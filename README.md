@@ -19,7 +19,7 @@ Python / C++ / Java
 🔗 Connect
 LeetCode Profile: [https://leetcode.com/u/lokesh_reddy_546/]
 CodeChef Profile: [https://www.codechef.com/users/soft_field_95]
-LinkedIn: [linkedin.com/in/lokesh-amarthaluri-388419310]
+LinkedIn: [https://www.linkedin.com/in/lokesh-amarthaluri-388419310/?skipRedirect=true]
 
 ⭐ Motivation
 
