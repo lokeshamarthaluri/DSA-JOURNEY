@@ -1,38 +1,53 @@
-# 75DaysLeetcode-Codechef-Problems
-Just To Develop/Improve my DSA Skills Day By Day📈
-🧠 Topics Covered
- Arrays & Strings
- Hashing
- Two Pointers / Sliding Window
- Recursion & Backtracking
- Linked Lists
- Stacks & Queues
- Trees & Binary Search Trees
- Graphs (BFS/DFS)
- Dynamic Programming
- Greedy Algorithms
- Heaps / Priority Queues
- Binary Search
- Bit Manipulation
-🛠️ Languages Used
-Python / C++ / Java 
-🔗 Connect
-LeetCode Profile: [https://leetcode.com/u/lokesh_reddy_546/]
-CodeChef Profile: [https://www.codechef.com/users/soft_field_95]
-LinkedIn: [https://www.linkedin.com/in/lokesh-amarthaluri-388419310/?skipRedirect=true]
+# DSA Journey 🚀
 
-⭐ Motivation
+My personal collection of Data Structures and Algorithms practice and solved coding problems. This repository helps me track my daily progress and organize solutions by platform, contest, and topic.
 
-"Consistency beats intensity. One problem a day, every day, adds up to mastery."
+## Repository Structure
 
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [1295-find-numbers-with-even-number-of-digits](https://github.com/lokeshamarthaluri/75DaysLeetcode-Codechef-Problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
-## Math
-|  |
-| ------- |
-| [1295-find-numbers-with-even-number-of-digits](https://github.com/lokeshamarthaluri/75DaysLeetcode-Codechef-Problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
-<!---LeetCode Topics End-->
+```text
+DSA-JOURNEY/
+├── CODE CHEF/
+│   └── CONTESTS/
+├── LEETCODE/
+│   ├── Arrays/
+│   ├── Binary Search/
+│   ├── Bit Manipulation/
+│   ├── CONTESTS/
+│   ├── DP/
+│   ├── Linked List/
+│   ├── Other/
+│   ├── Priority Queue/
+│   ├── Problem Of The Day/
+│   ├── Recursion/
+│   ├── Stack/
+│   ├── Strings/
+│   └── Trees/
+├── CODING NINJAS/
+├── GEEKSFORGEEKS/
+└── OTHER/
+```
+
+## How I organize solutions
+
+- **CodeChef:** Place contest solutions in `CODE CHEF/CONTESTS/<contest-name>/`.
+- **LeetCode:** Place regular solutions in the matching topic folder. Use `LEETCODE/CONTESTS/` for contest problems and `LEETCODE/Problem Of The Day/` for daily challenges.
+- **Coding Ninjas** and **GeeksforGeeks:** Keep platform solutions in their respective folders.
+- **Other:** Keep standalone practice and miscellaneous solutions here.
+
+Use descriptive filenames such as `1295-find-numbers-with-even-number-of-digits.java`. For each problem, a short README can record the problem link, approach, and time/space complexity.
+
+## Languages
+
+Java · C++ · Python
+
+## Profiles
+
+- [LeetCode](https://leetcode.com/u/lokesh_reddy_546/)
+- [CodeChef](https://www.codechef.com/users/soft_field_95)
+- [LinkedIn](https://www.linkedin.com/in/lokesh-amarthaluri-388419310/?skipRedirect=true)
+
+> Consistency beats intensity. One problem a day, every day, adds up to mastery.
+
+## Existing solution
+
+- [1295 — Find Numbers with Even Number of Digits](1295-find-numbers-with-even-number-of-digits/)
