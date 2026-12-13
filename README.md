@@ -8,8 +8,22 @@ My personal collection of Data Structures and Algorithms practice and solved cod
 DSA-JOURNEY/
 ├── CODE CHEF/
 │   └── CONTESTS/
+│       ├── DSAMONDAY008/
+│       ├── PJA01/
+│       ├── PJA03/
+│       ├── PJA05/
+│       ├── START227D/
+│       ├── START229D/
+│       ├── START238D/
+│       ├── START250D/
+│       ├── START251D/
+│       ├── START255D/
+│       ├── START258D/
+│       └── START268D/
 ├── LEETCODE/
 │   ├── Arrays/
+│   ├── Math/
+│   ├── Strings/
 │   ├── Binary Search/
 │   ├── Bit Manipulation/
 │   ├── CONTESTS/
@@ -20,7 +34,6 @@ DSA-JOURNEY/
 │   ├── Problem Of The Day/
 │   ├── Recursion/
 │   ├── Stack/
-│   ├── Strings/
 │   └── Trees/
 ├── CODING NINJAS/
 ├── GEEKSFORGEEKS/
@@ -34,7 +47,7 @@ DSA-JOURNEY/
 - **Coding Ninjas** and **GeeksforGeeks:** Keep platform solutions in their respective folders.
 - **Other:** Keep standalone practice and miscellaneous solutions here.
 
-Use descriptive filenames such as `1295-find-numbers-with-even-number-of-digits.java`. For each problem, a short README can record the problem link, approach, and time/space complexity.
+Use descriptive filenames with the problem number and a short title. For each problem, a short README can record the problem link, approach, and time/space complexity.
 
 ## Languages
 
@@ -42,12 +55,8 @@ Java · C++ · Python
 
 ## Profiles
 
-- [LeetCode](https://leetcode.com/u/lokesh_reddy_546/)
+- [LeetCode](https://leetcode.com/u/Lokesh_reddy_10/)
 - [CodeChef](https://www.codechef.com/users/soft_field_95)
 - [LinkedIn](https://www.linkedin.com/in/lokesh-amarthaluri-388419310/?skipRedirect=true)
 
 > Consistency beats intensity. One problem a day, every day, adds up to mastery.
-
-## Existing solution
-
-- [1295 — Find Numbers with Even Number of Digits](1295-find-numbers-with-even-number-of-digits/)

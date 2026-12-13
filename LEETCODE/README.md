@@ -1,8 +1,22 @@
-# Solutions
+# LeetCode Solutions
 
-Add your solved problems in this folder.
+Solutions are organized by problem topic:
 
-Suggested practices:
-- Use the problem number and a short problem title in the filename.
-- For contests, create a separate subfolder for each contest.
-- Add a short problem README when you want to record the problem link, approach, and complexity.
+- **Arrays:** array and matrix problems.
+- **Strings:** string processing and rotation problems.
+- **Math:** number and arithmetic problems.
+- **CONTESTS:** weekly and biweekly contest solutions.
+- **Problem Of The Day:** daily challenges.
+
+## Uploaded solutions
+
+| Problem | Folder |
+|---|---|
+| 1295. Find Numbers with Even Number of Digits | [Arrays](Arrays/) |
+| 3861. Minimum Capacity Box | [Arrays](Arrays/) |
+| 3884. First Matching Character From Both Ends | [Strings](Strings/) |
+| 4043. Count Rotations With Exactly K Adjacent Pairs | [Strings](Strings/) |
+| 7. Reverse Integer | [Math](Math/) |
+| 9. Palindrome Number | [Math](Math/) |
+
+Use the problem number and a short title in each filename.

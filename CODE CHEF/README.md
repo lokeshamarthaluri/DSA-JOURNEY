@@ -1,8 +1,20 @@
-# Solutions
+# CodeChef
 
-Add your solved problems in this folder.
+Contest solutions are organized by contest under [CONTESTS](CONTESTS/).
 
-Suggested practices:
-- Use the problem number and a short problem title in the filename.
-- For contests, create a separate subfolder for each contest.
-- Add a short problem README when you want to record the problem link, approach, and complexity.
+## Uploaded contests
+
+- [DSAMONDAY008](CONTESTS/DSAMONDAY008/)
+- [PJA01](CONTESTS/PJA01/)
+- [PJA03](CONTESTS/PJA03/)
+- [PJA05](CONTESTS/PJA05/)
+- [START227D](CONTESTS/START227D/)
+- [START229D](CONTESTS/START229D/)
+- [START238D](CONTESTS/START238D/)
+- [START250D](CONTESTS/START250D/)
+- [START251D](CONTESTS/START251D/)
+- [START255D](CONTESTS/START255D/)
+- [START258D](CONTESTS/START258D/)
+- [START268D](CONTESTS/START268D/)
+
+Each contest folder contains its corresponding source files.

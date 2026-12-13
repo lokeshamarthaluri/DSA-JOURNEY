@@ -1,8 +1,10 @@
-# Solutions
+# LeetCode — Arrays
 
-Add your solved problems in this folder.
+Store array and matrix problems here.
 
-Suggested practices:
-- Use the problem number and a short problem title in the filename.
-- For contests, create a separate subfolder for each contest.
-- Add a short problem README when you want to record the problem link, approach, and complexity.
+## Uploaded solutions
+
+- [1295 — Find Numbers with Even Number of Digits](1295-find-numbers-with-even-number-of-digits.java)
+- [3861 — Minimum Capacity Box](3861-minimum-capacity-box.java)
+
+The original 1295 solution folder at the repository root is preserved for compatibility with its existing link.
