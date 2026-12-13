@@ -17,7 +17,7 @@ class Codechef
     		    System.out.println("YES");
     		}
     		else{
-    		    System.out.println("N")
+    		    System.out.println("NO")
     		}
 		}
 		
