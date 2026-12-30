@@ -60,3 +60,19 @@ Java · C++ · Python
 - [LinkedIn](https://www.linkedin.com/in/lokesh-amarthaluri-388419310/?skipRedirect=true)
 
 > Consistency beats intensity. One problem a day, every day, adds up to mastery.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0015-3sum](https://github.com/lokeshamarthaluri/75DaysLeetcode-Codechef-Problems/tree/master/0015-3sum) |
+## Two Pointers
+|  |
+| ------- |
+| [0015-3sum](https://github.com/lokeshamarthaluri/75DaysLeetcode-Codechef-Problems/tree/master/0015-3sum) |
+## Sorting
+|  |
+| ------- |
+| [0015-3sum](https://github.com/lokeshamarthaluri/75DaysLeetcode-Codechef-Problems/tree/master/0015-3sum) |
+<!---LeetCode Topics End-->
